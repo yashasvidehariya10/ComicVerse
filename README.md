@@ -1,4 +1,5 @@
 # ComicVerse
+<<<<<<< HEAD
 
 ComicVerse is a playful, comic-inspired manga website for browsing genres, meeting an eccentric cast of characters, checking episode listings, and reading a five-page comic. The interface uses bold halftone styling, warm paper tones, hand-drawn shapes, stickers, and energetic pop-art typography.
 
@@ -119,3 +120,6 @@ When the reader section is visible:
 ## Browser Support
 
 ComicVerse works in modern browsers such as Chrome, Edge, Firefox, and Safari.
+=======
+A huge platform for comic and manga lovers in digital world
+>>>>>>> 132753c948906dd605574d1ffec5a6ab505fc05c
